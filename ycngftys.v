@@ -69,7 +69,8 @@ apply Rplus_lt_compat_l.
 pattern (Rsqr (yP x)) at 1 in |- *; rewrite <- Rplus_0_r.
 apply Rplus_lt_compat_l.
 apply Rsqr_pos_lt.
-red in |- *; intro; assert (H0 := cond_pos eps); rewrite H in H0;
+red in |- *; intro; assert (H0 := cond_pos eps);
+ unfold reverse_coercion in H; rewrite H in H0;
  elim (Rlt_irrefl _ H0).
 Qed.
 

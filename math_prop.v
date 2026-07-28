@@ -18,7 +18,7 @@ Require Import Reals.
 Require Import trajectory_const.
 Require Import rrho.
 Require Import constants.
-Require Import Omega.
+Require Import Lia.
 
 (* Verifiable in MuPAD *)
 Axiom

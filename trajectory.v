@@ -24,7 +24,7 @@ Require Import trajectory_def.
 Require Import constants.
 Require Import ycngftys.
 Require Import ycngstys.
-Require Import Omega.
+Require Import Lia.
 
 Unset Standard Proposition Elimination Names.
 

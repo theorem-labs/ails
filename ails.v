@@ -19,7 +19,7 @@ Require Import trajectory_const.
 Require Import constants.
 Require Import ails_def.
 Require Import tau.
-Require Import Omega.
+Require Import Lia.
 
 Unset Standard Proposition Elimination Names.
 

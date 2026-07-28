@@ -19,7 +19,7 @@ Require Import trajectory_const.
 Require Import trajectory_def.
 Require Import constants.
 Require Import ails_def.
-Require Import Omega.
+Require Import Lia.
 
 Lemma cond1_sty :
  forall (tr : Trajectory) (t : R), (- toDeg MaxBank <= toDeg (phi tr t))%R.

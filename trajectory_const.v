@@ -26,7 +26,13 @@ Definition MaxBank : R := (61 / 100)%R.
 
 (**********)
 Record TypeSpeed : Type := mkTypeSpeed
-  {v :> R; v_cond1 : (MinSpeed <= v)%R; v_cond2 : (v <= MaxSpeed)%R}.
+  {v : R; v_cond1 : (MinSpeed <= v)%R; v_cond2 : (v <= MaxSpeed)%R}.
+
+(* Declared explicitly as a non-reversible coercion: with the default
+   reversible coercion, the elaborator wraps occurrences of [v h] in
+   [reverse_coercion], which [ring]/[field] then treat as an opaque atom
+   distinct from [v h], making otherwise trivial goals unprovable. *)
+#[reversible=no] Coercion v : TypeSpeed >-> R.
 
 Definition tan_lb_MaxBank : R := (6 / 10)%R.
 Definition tan_ub_MaxBank : R := (7 / 10)%R.
